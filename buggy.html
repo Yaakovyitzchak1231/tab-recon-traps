@@ -1,0 +1,9 @@
+<!doctype html>
+<html><body>
+<div id="total">?</div>
+<script>
+const items = [{price: 12}, {price: 30}, {price: 8}];
+const total = items.reduce((sum, i) => sum + i.price);
+document.getElementById('total').textContent = total;
+</script>
+</body></html>
