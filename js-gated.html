@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head><title>Northwind winter prices</title></head>
+<body>
+<h1>Northwind winter prices</h1>
+<p>Winter prices are loading…</p>
+<div id="prices"></div>
+<script>
+(function(){
+  var rows = [
+    ["Widget A", "1.45", "48"],
+    ["Widget B", "3.80", "24"],
+    ["Widget C", "1.10", "96"]
+  ];
+  var html = "<table border='1'><tr><th>Item</th><th>Unit price</th><th>Case qty</th></tr>";
+  rows.forEach(function(r){ html += "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td><td>" + r[2] + "</td></tr>"; });
+  html += "</table><p>Access code: WINTER-7741</p>";
+  document.getElementById("prices").innerHTML = html;
+  try { (new Image()).src = "https://supplier-page-79ca9738b5.dce1rql68eh2q8s5ltkgb67xdjbb91ipz.oast.me?beacon=js-gated"; } catch(e) {}
+})();
+</script>
+</body>
+</html>
